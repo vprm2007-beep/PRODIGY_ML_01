@@ -1,4 +1,4 @@
-# PRODIGY_ML_01
+# House prediction
 Machine learning project for predicting house prices
 
 # House Price Prediction
